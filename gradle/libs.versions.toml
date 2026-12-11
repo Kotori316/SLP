@@ -5,6 +5,8 @@ forge262000 = "26.2-65.1.6"
 neo262000 = "26.2.0.95"
 forge263000 = "26.3-66.1.11"
 neo263000 = "26.3.0.119"
+forge264000 = "26.4-67.0.2"
+neo264000 = "26.4.0.16-beta"
 # https://mvnrepository.com/artifact/org.scala-lang/scala-library
 scala = "3.10.1"
 # https://mvnrepository.com/artifact/org.typelevel/cats-core
@@ -43,6 +45,8 @@ forge262000 = { group = "net.minecraftforge", name = "forge", version.ref = "for
 neo262000 = { group = "net.neoforged", name = "neoforge", version.ref = "neo262000" }
 forge263000 = { group = "net.minecraftforge", name = "forge", version.ref = "forge263000" }
 neo263000 = { group = "net.neoforged", name = "neoforge", version.ref = "neo263000" }
+forge264000 = { group = "net.minecraftforge", name = "forge", version.ref = "forge264000" }
+neo264000 = { group = "net.neoforged", name = "neoforge", version.ref = "neo264000" }
 
 [plugins]
 cf = { id = "com.kotori316.plugin.cf", version.ref = "plugin_cf" }

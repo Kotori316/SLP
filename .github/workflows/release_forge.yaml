@@ -19,6 +19,10 @@ on:
         description: '26.3 - Forge'
         type: boolean
         default: false
+      forge_26_4:
+        description: '26.4 - Forge'
+        type: boolean
+        default: false
       neoforge_26_1:
         description: '26.1 - NeoForge'
         type: boolean
@@ -31,6 +35,10 @@ on:
         description: '26.3 - NeoForge'
         type: boolean
         default: false
+      neoforge_26_4:
+        description: '26.4 - NeoForge'
+        type: boolean
+        default: false
 
 jobs:
   release:
@@ -41,9 +49,11 @@ jobs:
       INCLUDE_FORGE_26_1_2: ${{ inputs.all || inputs.forge_26_1 }}
       INCLUDE_FORGE_26_2_0: ${{ inputs.all || inputs.forge_26_2 }}
       INCLUDE_FORGE_26_3_0: ${{ inputs.all || inputs.forge_26_3 }}
+      INCLUDE_FORGE_26_4_0: ${{ inputs.all || inputs.forge_26_4 }}
       INCLUDE_NEOFORGE_26_1_2: ${{ inputs.all || inputs.neoforge_26_1 }}
       INCLUDE_NEOFORGE_26_2_0: ${{ inputs.all || inputs.neoforge_26_2 }}
       INCLUDE_NEOFORGE_26_3_0: ${{ inputs.all || inputs.neoforge_26_3 }}
+      INCLUDE_NEOFORGE_26_4_0: ${{ inputs.all || inputs.neoforge_26_4 }}
     permissions:
       id-token: write
       contents: write
@@ -54,8 +64,8 @@ jobs:
       - name: Check at least one target selected
         if: >-
           inputs.all != true &&
-          inputs.forge_26_1 != true && inputs.forge_26_2 != true && inputs.forge_26_3 != true &&
-          inputs.neoforge_26_1 != true && inputs.neoforge_26_2 != true && inputs.neoforge_26_3 != true
+          inputs.forge_26_1 != true && inputs.forge_26_2 != true && inputs.forge_26_3 != true && inputs.forge_26_4 != true &&
+          inputs.neoforge_26_1 != true && inputs.neoforge_26_2 != true && inputs.neoforge_26_3 != true && inputs.neoforge_26_4 != true
         run: |
           echo "::error::No release target selected. Check at least one platform, or 'all'."
           exit 1
