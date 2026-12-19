@@ -1,7 +1,6 @@
 pluginManagement {
     repositories {
         mavenLocal()
-        gradlePluginPortal()
         maven { url = uri("https://maven.minecraftforge.net/") }
         maven { url = uri("https://maven.neoforged.net/releases") }
         maven { url = uri("https://maven.parchmentmc.org") }
@@ -9,6 +8,11 @@ pluginManagement {
             name = "Kotori316 Plugin"
             url = uri("https://maven.kotori316.com")
         }
+        maven {
+            name = "GoogleMirror"
+            url = uri("https://maven-central.storage-download.googleapis.com/maven2")
+        }
+        gradlePluginPortal()
     }
 }
 

@@ -49,7 +49,18 @@ repositories {
     minecraft.mavenizer(this)
     maven(fg.forgeMaven)
     maven(fg.minecraftLibsMaven)
-    mavenCentral()
+    maven {
+        name = "GoogleMirror"
+        url = uri("https://maven-central.storage-download.googleapis.com/maven2")
+        content {
+            excludeGroup("net.minecraft")
+        }
+    }
+    mavenCentral {
+        content {
+            excludeGroup("net.minecraft")
+        }
+    }
 }
 
 val forgeJarJarOutput: Provider<RegularFile> = project(":forge-26.2.0").tasks
