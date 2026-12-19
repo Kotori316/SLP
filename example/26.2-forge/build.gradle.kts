@@ -57,7 +57,7 @@ val forgeJarJarOutput: Provider<RegularFile> = project(":forge-26.2.0").tasks
     .flatMap { it.archiveFile }
 
 dependencies {
-    implementation(minecraft.dependency(libs.forge262000))
+    implementation(minecraft.dependency(libs.forge260200))
     compileOnly(libs.scala3)
     // Cats is provided at runtime by the SLP jarJar fat jar. Only needed for compilation here.
     compileOnly(libs.bundles.cats) { isTransitive = false }

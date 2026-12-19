@@ -1,12 +1,12 @@
 [versions]
 forge260102="26.1.2-64.1.7"
 neo260102="26.1.2.130"
-forge262000 = "26.2-65.1.6"
-neo262000 = "26.2.0.95"
-forge263000 = "26.3-66.1.12"
-neo263000 = "26.3.0.119"
-forge264001 = "26.4.1-68.0.0"
-neo264001 = "26.4.1.3-beta"
+forge260200 = "26.2-65.1.6"
+neo260200 = "26.2.0.95"
+forge260300 = "26.3-66.1.12"
+neo260300 = "26.3.0.119"
+forge260401 = "26.4.1-68.0.0"
+neo260401 = "26.4.1.3-beta"
 # https://mvnrepository.com/artifact/org.scala-lang/scala-library
 scala = "3.10.1"
 # https://mvnrepository.com/artifact/org.typelevel/cats-core
@@ -41,12 +41,12 @@ mockito_core = { group = "org.mockito", name = "mockito-core", version.ref = "mo
 mockito_inline = { group = "org.mockito", name = "mockito-inline", version.ref = "mockito-inline" }
 forge260102 = { group = "net.minecraftforge", name = "forge", version.ref = "forge260102" }
 neo260102 = { group = "net.neoforged", name = "neoforge", version.ref = "neo260102" }
-forge262000 = { group = "net.minecraftforge", name = "forge", version.ref = "forge262000" }
-neo262000 = { group = "net.neoforged", name = "neoforge", version.ref = "neo262000" }
-forge263000 = { group = "net.minecraftforge", name = "forge", version.ref = "forge263000" }
-neo263000 = { group = "net.neoforged", name = "neoforge", version.ref = "neo263000" }
-forge264001 = { group = "net.minecraftforge", name = "forge", version.ref = "forge264001" }
-neo264001 = { group = "net.neoforged", name = "neoforge", version.ref = "neo264001" }
+forge260200 = { group = "net.minecraftforge", name = "forge", version.ref = "forge260200" }
+neo260200 = { group = "net.neoforged", name = "neoforge", version.ref = "neo260200" }
+forge260300 = { group = "net.minecraftforge", name = "forge", version.ref = "forge260300" }
+neo260300 = { group = "net.neoforged", name = "neoforge", version.ref = "neo260300" }
+forge260401 = { group = "net.minecraftforge", name = "forge", version.ref = "forge260401" }
+neo260401 = { group = "net.neoforged", name = "neoforge", version.ref = "neo260401" }
 
 [plugins]
 cf = { id = "com.kotori316.plugin.cf", version.ref = "plugin_cf" }

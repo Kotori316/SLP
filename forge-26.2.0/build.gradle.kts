@@ -14,7 +14,7 @@ plugins {
 evaluationDependsOn(":common")
 
 val minecraftVersion = "26.2"
-val forgeVersion = libs.versions.forge262000.get()
+val forgeVersion = libs.versions.forge260200.get()
 version = "${project.property("modVersion")}-mc${minecraftVersion}-${libs.versions.scala.get()}"
 group = "com.kotori316" // http://maven.apache.org/guides/mini/guide-naming-conventions.html
 base {
@@ -51,7 +51,7 @@ tasks.named("jarJar", org.gradle.jvm.tasks.Jar::class) {
 }
 
 dependencies {
-    implementation(minecraft.dependency(libs.forge262000))
+    implementation(minecraft.dependency(libs.forge260200))
     compileOnly(project(":common"))
     implementation(libs.scala)
     implementation(libs.bundles.cats) { isTransitive = false }

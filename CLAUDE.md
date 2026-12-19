@@ -33,20 +33,20 @@ When adding a new MC version (e.g. `forge-X.Y.Z` / `neoforge-X.Y.Z`), touch the 
 
 ```toml
 [versions]
-forge263000 = "26.3-66.0.2"
-neo263000 = "26.3.0.6-beta"
+forge260300 = "26.3-66.0.2"
+neo260300 = "26.3.0.6-beta"
 
 [libraries]
-forge263000 = { group = "net.minecraftforge", name = "forge", version.ref = "forge263000" }
-neo263000 = { group = "net.neoforged", name = "neoforge", version.ref = "neo263000" }
+forge260300 = { group = "net.minecraftforge", name = "forge", version.ref = "forge260300" }
+neo260300 = { group = "net.neoforged", name = "neoforge", version.ref = "neo260300" }
 ```
 
 **`com.kotori316.common.version.gradle.kts`**:
 ```kotlin
 fun pfVersion(platform: String): String {
     return when (platform) {
-       "forge-26.3.0" -> catalog.findVersion("forge263000").map { it.requiredVersion }.get()
-       "neoforge-26.3.0" -> catalog.findVersion("neo263000").map { it.requiredVersion }.get()
+       "forge-26.3.0" -> catalog.findVersion("forge260300").map { it.requiredVersion }.get()
+       "neoforge-26.3.0" -> catalog.findVersion("neo260300").map { it.requiredVersion }.get()
         // ...
     }
 }

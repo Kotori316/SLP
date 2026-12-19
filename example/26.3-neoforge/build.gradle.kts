@@ -13,7 +13,7 @@ group = "com.kotori316.slp.examples"
 java.toolchain.languageVersion = JavaLanguageVersion.of(25)
 
 neoForge {
-    version = libs.versions.neo263000.get()
+    version = libs.versions.neo260300.get()
 
     runs {
         create("gameTestServer") {

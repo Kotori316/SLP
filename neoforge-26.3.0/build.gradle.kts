@@ -11,7 +11,7 @@ plugins {
 evaluationDependsOn(":common")
 
 val minecraftVersion = "26.3"
-val neoVersion = libs.versions.neo263000.get()
+val neoVersion = libs.versions.neo260300.get()
 version = "${project.property("modVersion")}-mc${minecraftVersion}-${libs.versions.scala.get()}"
 group = "com.kotori316" // http://maven.apache.org/guides/mini/guide-naming-conventions.html
 base {
