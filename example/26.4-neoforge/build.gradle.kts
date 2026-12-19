@@ -13,7 +13,7 @@ group = "com.kotori316.slp.examples"
 java.toolchain.languageVersion = JavaLanguageVersion.of(25)
 
 neoForge {
-    version = libs.versions.neo264000.get()
+    version = libs.versions.neo264001.get()
 
     runs {
         create("gameTestServer") {
@@ -39,7 +39,7 @@ dependencies {
     compileOnly(libs.scala3)
     // Cats is provided at runtime by the SLP jar (JarInJar). Only needed for compilation here.
     compileOnly(libs.bundles.cats) { isTransitive = false }
-    runtimeOnly(project(":neoforge-26.4.0")) {
+    runtimeOnly(project(":neoforge-26.4.1")) {
         isTransitive = false
     }
 }

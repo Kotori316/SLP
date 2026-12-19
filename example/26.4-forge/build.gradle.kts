@@ -5,7 +5,7 @@ plugins {
 }
 
 base {
-    archivesName = "slp_example_26.4.0"
+    archivesName = "slp_example_26.4.1"
 }
 
 version = "1.0.0"
@@ -52,12 +52,12 @@ repositories {
     mavenCentral()
 }
 
-val forgeJarJarOutput: Provider<RegularFile> = project(":forge-26.4.0").tasks
+val forgeJarJarOutput: Provider<RegularFile> = project(":forge-26.4.1").tasks
     .named("jarJar", org.gradle.jvm.tasks.Jar::class)
     .flatMap { it.archiveFile }
 
 dependencies {
-    implementation(minecraft.dependency(libs.forge264000))
+    implementation(minecraft.dependency(libs.forge264001))
     compileOnly(libs.scala3)
     // Cats is provided at runtime by the SLP jarJar fat jar. Only needed for compilation here.
     compileOnly(libs.bundles.cats) { isTransitive = false }

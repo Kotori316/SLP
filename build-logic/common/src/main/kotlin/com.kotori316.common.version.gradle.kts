@@ -33,8 +33,8 @@ fun pfVersion(platform: String): String {
         "neoforge-26.2.0" -> catalog.findVersion("neo262000").map { it.requiredVersion }.get()
         "forge-26.3.0" -> catalog.findVersion("forge263000").map { it.requiredVersion }.get()
         "neoforge-26.3.0" -> catalog.findVersion("neo263000").map { it.requiredVersion }.get()
-        "forge-26.4.0" -> catalog.findVersion("forge264000").map { it.requiredVersion }.get()
-        "neoforge-26.4.0" -> catalog.findVersion("neo264000").map { it.requiredVersion }.get()
+        "forge-26.4.1" -> catalog.findVersion("forge264001").map { it.requiredVersion }.get()
+        "neoforge-26.4.1" -> catalog.findVersion("neo264001").map { it.requiredVersion }.get()
         else -> throw IllegalArgumentException("Unknown platform: $platform")
     }
 }

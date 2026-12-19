@@ -49,11 +49,11 @@ jobs:
       INCLUDE_FORGE_26_1_2: ${{ inputs.all || inputs.forge_26_1 }}
       INCLUDE_FORGE_26_2_0: ${{ inputs.all || inputs.forge_26_2 }}
       INCLUDE_FORGE_26_3_0: ${{ inputs.all || inputs.forge_26_3 }}
-      INCLUDE_FORGE_26_4_0: ${{ inputs.all || inputs.forge_26_4 }}
+      INCLUDE_FORGE_26_4_1: ${{ inputs.all || inputs.forge_26_4 }}
       INCLUDE_NEOFORGE_26_1_2: ${{ inputs.all || inputs.neoforge_26_1 }}
       INCLUDE_NEOFORGE_26_2_0: ${{ inputs.all || inputs.neoforge_26_2 }}
       INCLUDE_NEOFORGE_26_3_0: ${{ inputs.all || inputs.neoforge_26_3 }}
-      INCLUDE_NEOFORGE_26_4_0: ${{ inputs.all || inputs.neoforge_26_4 }}
+      INCLUDE_NEOFORGE_26_4_1: ${{ inputs.all || inputs.neoforge_26_4 }}
     permissions:
       id-token: write
       contents: write

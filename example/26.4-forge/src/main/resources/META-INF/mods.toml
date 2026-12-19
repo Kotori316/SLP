@@ -10,12 +10,12 @@ description = "Examples of SLP"
 [[dependencies.slp_examples]]
 modId = "forge"
 mandatory = true
-versionRange = "[67.0.0, 68)"
+versionRange = "[68.0.0, 69)"
 ordering = "NONE"
 side = "BOTH"
 [[dependencies.slp_examples]]
 modId = "minecraft"
 mandatory = true
-versionRange = "[26.4.0, 26.5.0)"
+versionRange = "[26.4.1, 26.5.0)"
 ordering = "NONE"
 side = "BOTH"
