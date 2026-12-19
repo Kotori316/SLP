@@ -133,27 +133,28 @@ publishing {
     }
 }
 
+val jarSignExecuteCondition = project.hasProperty("jarSign.keyAlias") &&
+        project.hasProperty("jarSign.keyLocation") &&
+        project.hasProperty("jarSign.storePass")
+
+val jarSignTasks = listOf(
+    "jar" to tasks.jar,
+    "sourcesJar" to tasks.sourcesJar,
+    "devJar" to tasks.devJar,
+).map { (name, jarTask) ->
+    tasks.register<JarSignTask>("jksSignArchive" + name.replaceFirstChar { it.uppercase() }) {
+        dependsOn(jarTask)
+        jarFile = jarTask.flatMap { it.archiveFile }
+        keyAlias = project.findProperty("jarSign.keyAlias")?.toString()
+        keyStore = project.findProperty("jarSign.keyLocation")?.toString()
+        storePass = project.findProperty("jarSign.storePass")?.toString()
+        onlyIf { jarSignExecuteCondition }
+    }
+}
+
 val jksSignJar = tasks.register("jksSignJar") {
     dependsOn(tasks.jar, tasks.sourcesJar, tasks.devJar)
-    val executeCondition = project.hasProperty("jarSign.keyAlias") &&
-            project.hasProperty("jarSign.keyLocation") &&
-            project.hasProperty("jarSign.storePass")
-    onlyIf { executeCondition }
-    doLast {
-        listOf(tasks.jar, tasks.sourcesJar, tasks.devJar).forEach { t ->
-            ant.withGroovyBuilder {
-                "signjar"(
-                    "jar" to t.get().archiveFile.get(),
-                    "alias" to project.findProperty("jarSign.keyAlias"),
-                    "keystore" to project.findProperty("jarSign.keyLocation"),
-                    "storepass" to project.findProperty("jarSign.storePass"),
-                    "sigalg" to "Ed25519",
-                    "digestalg" to "SHA-256",
-                    "tsaurl" to "http://timestamp.digicert.com",
-                )
-            }
-        }
-    }
+    dependsOn(jarSignTasks)
 }
 
 tasks.assemble {
