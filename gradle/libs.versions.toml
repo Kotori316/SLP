@@ -6,7 +6,7 @@ neo260200 = "26.2.0.95"
 forge260300 = "26.3-66.1.13"
 neo260300 = "26.3.0.119"
 forge260401 = "26.4.1-68.0.1"
-neo260401 = "26.4.1.3-beta"
+neo260401 = "26.4.1.4-beta"
 # https://mvnrepository.com/artifact/org.scala-lang/scala-library
 scala = "3.10.1"
 # https://mvnrepository.com/artifact/org.typelevel/cats-core
